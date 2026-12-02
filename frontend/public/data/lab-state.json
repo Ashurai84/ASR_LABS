@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T15:02:11.679Z",
+    "generated_at": "2026-12-02T18:49:23.746Z",
     "version": "1.1",
     "system_health": "operational"
   },
@@ -36,7 +36,7 @@
       "health": {
         "score": 26,
         "previous_score": 26,
-        "last_calculated_at": "2026-12-01T15:02:11.676Z",
+        "last_calculated_at": "2026-12-02T18:49:23.742Z",
         "breakdown": {
           "activity": 0,
           "delivery": 20,
@@ -91,7 +91,7 @@
       "health": {
         "score": 20,
         "previous_score": 20,
-        "last_calculated_at": "2026-12-01T15:02:11.678Z",
+        "last_calculated_at": "2026-12-02T18:49:23.744Z",
         "breakdown": {
           "activity": 0,
           "delivery": 0,
@@ -192,7 +192,7 @@
       "health": {
         "score": 20,
         "previous_score": 20,
-        "last_calculated_at": "2026-12-01T15:02:11.678Z",
+        "last_calculated_at": "2026-12-02T18:49:23.744Z",
         "breakdown": {
           "activity": 0,
           "delivery": 0,
